@@ -16,6 +16,9 @@ ander breken, en kan een student één map downloaden en meteen aan de slag.
 
 ## Snel starten
 
+Verse laptop? [`INSTALLATIE.md`](INSTALLATIE.md) loopt Python, git en de virtual environments
+stap voor stap door, Windows inbegrepen.
+
 ### Alles tegelijk
 
 ```bash
